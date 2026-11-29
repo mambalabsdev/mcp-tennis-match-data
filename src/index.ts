@@ -214,7 +214,7 @@ server.registerTool(
       "Give a date or date range. Returns ATP and WTA matches with players, seeds, round, status, and set scores, or set mode to rankings for the current lists. Filter by player, tournament, draw, or status. Refused reads and summary rows are free. Pay per event on Apify.",
     annotations: {
       title: "Get tennis match data",
-      readOnlyHint: true,
+      readOnlyHint: false,
       destructiveHint: false,
       idempotentHint: true,
       openWorldHint: true,
