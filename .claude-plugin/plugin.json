@@ -1,0 +1,47 @@
+{
+  "name": "mamba-tennis-match-data",
+  "displayName": "Tennis Match Data",
+  "version": "1.0.3",
+  "description": "MCP server for Tennis Match Data. ATP and WTA results, schedules, and rankings by date as flat rows. Runs on Apify.",
+  "author": {
+    "name": "Mamba Labs",
+    "email": "labs@mambamindsetgrowth.com",
+    "url": "https://mambabuilt.com"
+  },
+  "homepage": "https://mambabuilt.com/servers/tennis-match-data",
+  "repository": "https://github.com/mambalabsdev/mcp-tennis-match-data",
+  "license": "MIT",
+  "keywords": [
+    "mcp",
+    "model-context-protocol",
+    "tennis",
+    "atp",
+    "wta",
+    "scores",
+    "rankings"
+  ],
+  "icon": "./logo.png",
+  "documentationUrl": "https://mambabuilt.com/servers/tennis-match-data",
+  "supportUrl": "https://github.com/mambalabsdev/mcp-tennis-match-data/issues",
+  "userConfig": {
+    "apify_token": {
+      "type": "string",
+      "title": "Apify API token",
+      "description": "Apify API token from https://console.apify.com/account/integrations",
+      "sensitive": true,
+      "required": true
+    }
+  },
+  "mcpServers": {
+    "mamba-tennis-match-data": {
+      "command": "npx",
+      "args": [
+        "-y",
+        "@mambalabsdev/mcp-tennis-match-data@1.0.3"
+      ],
+      "env": {
+        "APIFY_TOKEN": "${user_config.apify_token}"
+      }
+    }
+  }
+}
