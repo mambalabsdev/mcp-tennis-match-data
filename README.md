@@ -20,6 +20,8 @@ An MCP server for the Mamba Labs Tennis Match Data actor on Apify. ATP and WTA r
 
 Give a date or date range. The actor reads the public ESPN tennis scoreboard and returns one row per match with players, seeds, round, status, and set scores. It can also return the current ATP and WTA rankings. Refused reads and summary rows are free.
 
+New on 2026-12-11: every row also carries `sets_played`, `games_winner`, `games_loser`, `tiebreaks_played`, and `straight_sets`.
+
 All of the work runs on Apify. This package is a thin client that starts the actor run, waits for it, and hands back the dataset rows.
 
 ## Quick start
