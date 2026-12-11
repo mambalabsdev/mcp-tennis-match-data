@@ -4,6 +4,8 @@
 
 An MCP server for the Mamba Labs Tennis Match Data actor on Apify. ATP and WTA results, schedules, and rankings by date.
 
+![Tennis Match Data output sample](docs/screenshots/tennis-match-data.png)
+
 ## What's Inside
 
 - [What it does](#what-it-does)
